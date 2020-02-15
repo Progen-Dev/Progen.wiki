@@ -1,5 +1,3 @@
-![LOGO](https://github.com/Progen-Dev/Progen/blob/master/images/Progen.png)
-
-
 # INDEX
 - [Index]()
+- [Commands](https://github.com/Progen-Dev/Progen/wiki/Commands)
