@@ -1,3 +1,5 @@
 Getting Started
 
-- test
+- Invite
+- How to Invite
+- Vote
