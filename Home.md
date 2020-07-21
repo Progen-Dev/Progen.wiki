@@ -5,10 +5,10 @@
 <br>
 <div align="Left">
 <h1>Invite</h1>
-<table>
-<ul><a href="https://discord.com/oauth2/authorize?client_id=495293590503817237&scope=bot&permissions=8">Progen</a></ul>
-<ul><a href="https://discord.com/oauth2/authorize?client_id=662647209929605126&scope=bot&permissions=3145728">Progen Music1</a></ul>
-<ul><a href="https://discord.com/oauth2/authorize?client_id=662647378385305620&scope=bot&permissions=3145728">Progen Music2</a></ul>
-</table>
+<ul>
+<li><a href="https://discord.com/oauth2/authorize?client_id=495293590503817237&scope=bot&permissions=8">Progen</a></li>
+<li><a href="https://discord.com/oauth2/authorize?client_id=662647209929605126&scope=bot&permissions=3145728">Progen Music1</a></li>
+<li><a href="https://discord.com/oauth2/authorize?client_id=662647378385305620&scope=bot&permissions=3145728">Progen Music2</a></li>
+</ul>
 
 
