@@ -12,7 +12,12 @@
 <li><a href="https://discord.com/oauth2/authorize?client_id=662647378385305620&scope=bot&permissions=3145728">Progen Music2</a></li>
 <li><a href="https://discord.gg/rPeBPkr">Discord Server</a></li>
 <li><a href="https://progen-bot.de">Homepage</a></li>
-<li><a href="https://pwi.progen-bot.de>Check Progens Web interface</a></li>
+<li><a href="https://pwi.progen-bot.de">Check Progen's Web interface</a></li>
+</ul>
+<h1>Documentation</h1>
+<ul>
+<li>Commands</li>
+<li>REST API</li>
 </ul>
 
 
