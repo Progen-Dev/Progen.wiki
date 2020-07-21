@@ -2,6 +2,13 @@
 <img src="https://github.com/Progen-Dev/Progen-Graphics/blob/master/logo_round.446a0937.png" height=300 width=300/>
 <h1>Progen</h1>
 <strong>Multi purpose discord bot with webinterface, music, administration, tools, games and more!</strong>
-<br><br>
-<h1>Index</h1>
+<br>
+<div align="Left">
+<h1>Invite</h1>
+<table>
+<ul><a href="https://discord.com/oauth2/authorize?client_id=495293590503817237&scope=bot&permissions=8">Progen</a></ul>
+<ul><a href="https://discord.com/oauth2/authorize?client_id=662647209929605126&scope=bot&permissions=3145728">Progen Music1</a></ul>
+<ul><a href="https://discord.com/oauth2/authorize?client_id=662647378385305620&scope=bot&permissions=3145728">Progen Music2</a></ul>
+</table>
+
 
