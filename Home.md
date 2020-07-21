@@ -4,11 +4,15 @@
 <strong>Multi purpose discord bot with webinterface, music, administration, tools, games and more!</strong>
 <br>
 <div align="Left">
-<h1>Invite</h1>
+<h1>Index</h1>
+<h1>Getting Started</h1>
 <ul>
 <li><a href="https://discord.com/oauth2/authorize?client_id=495293590503817237&scope=bot&permissions=8">Progen</a></li>
 <li><a href="https://discord.com/oauth2/authorize?client_id=662647209929605126&scope=bot&permissions=3145728">Progen Music1</a></li>
 <li><a href="https://discord.com/oauth2/authorize?client_id=662647378385305620&scope=bot&permissions=3145728">Progen Music2</a></li>
+<li><a href="https://discord.gg/rPeBPkr">Discord Server</a></li>
+<li><a href="https://progen-bot.de">Homepage</a></li>
+<li><a href="https://pwi.progen-bot.de>Check Progens Web interface</a></li>
 </ul>
 
 
